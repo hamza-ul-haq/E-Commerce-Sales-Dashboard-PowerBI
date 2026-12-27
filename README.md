@@ -2,7 +2,7 @@
 
 **An interactive Power BI report that turns sales data into business decisions.**
 
-![Dashboard Preview](dashboard.png)
+![Dashboard Preview](E_Commerce%20dashboard.png)
 
 ## Business Objective
 
